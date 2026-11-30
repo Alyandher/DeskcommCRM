@@ -112,7 +112,7 @@ async function ensureDefaultModel(orgId: string): Promise<void> {
     console.log(`[provoke] default_model já definido: ${llm.default_model}`);
     return;
   }
-  const model = arg("model", "claude-sonnet-4-5");
+  const model = arg("model", "claude-sonnet-4-6");
   const next = { ...settings, llm: { ...llm, provider: "anthropic", default_model: model } };
   const { error: upErr } = await admin
     .from("organizations")

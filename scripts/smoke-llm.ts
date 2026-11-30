@@ -34,7 +34,6 @@ const MIN_CACHEABLE: Record<string, number> = {
   'claude-haiku-4-5': 4096,
   'claude-opus-4-8': 4096,
   'claude-sonnet-4-6': 2048,
-  'claude-sonnet-4-5': 1024,
 };
 const ORG = 'ab5a0c3e-0000-4000-8000-00000000c0de';
 
